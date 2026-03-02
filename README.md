@@ -1,0 +1,2 @@
+# autonomous-evolutionary-strategy-generator--aesg-
+**TITLE:** Autonomous Evolutionary Strategy Generator (AESG)**DESCRIPTION:**  The AESG is an AI-driven engine designed to autonomously generate, test, and deploy novel trading strategies in real-time. It leverages unsupervised learning and reinforcement techniques to identify market inefficiencies and evolve strategies without human intervention.**
